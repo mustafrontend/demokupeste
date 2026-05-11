@@ -1,0 +1,64 @@
+# =========================================================
+# robots.txt — pleksimerdivenkorkuluklar.com
+# Hedef: "pleksi korkuluk" ve "küpeşte" aramalarda 1. sıra
+# =========================================================
+
+# Tüm botlara genel kural
+User-agent: *
+Allow: /
+Allow: /photo/
+Disallow: /api/
+Disallow: /admin
+Disallow: /private
+Disallow: /_next/
+Disallow: /node_modules/
+
+# Google Web Crawler
+User-agent: Googlebot
+Allow: /
+Allow: /photo/
+Crawl-delay: 0
+
+# Google Görsel Arama — ürün görselleri için kritik
+User-agent: Googlebot-Image
+Allow: /photo/
+Allow: /public/
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.png$
+Allow: /*.webp$
+
+# Google Denetim Aracı
+User-agent: Google-InspectionTool
+Allow: /
+
+# Bing Web Crawler
+User-agent: Bingbot
+Allow: /
+Allow: /photo/
+Crawl-delay: 1
+
+# Yandex (Rusya + Türkiye'de güçlü)
+User-agent: Yandex
+Allow: /
+Allow: /photo/
+Crawl-delay: 2
+
+# Rakip araştırma botlarını engelle (bant genişliği koru)
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+# Sitemap bildirimleri
+Sitemap: https://www.pleksimerdivenkorkuluklar.com/sitemap.xml

@@ -1,0 +1,559 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  sitemap.xml — pleksimerdivenkorkuluklar.com
+  Güncelleme: 2026-05-11
+  Hedef anahtar kelimeler: "pleksi korkuluk", "küpeşte", "merdiven korkuluğu"
+  Image sitemap namespace eklendi → Google Görsel arama için ürün görselleri indeksleniyor
+-->
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+
+  <!-- ═══════════════════════════════════════════════════
+       ANA SAYFA — Öncelik: 1.0
+       ═══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-1-367x367.jpg</image:loc>
+      <image:title>Pleksi Küpeşte Modelleri — Gold Küpeşte İstanbul</image:title>
+      <image:caption>Pleksi korkuluk ve küpeşte sistemleri, İstanbul Ümraniye üretim ve montaj</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-korkuluk-slider-1-367x367.jpg</image:loc>
+      <image:title>Pleksi Korkuluk Modelleri İstanbul</image:title>
+      <image:caption>Ölçüye özel pleksi merdiven korkuluğu imalat ve montaj hizmeti</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-2-300x300.jpg</image:loc>
+      <image:title>Pleksi Küpeşte Sistemleri</image:title>
+      <image:caption>Modern pleksi küpeşte çözümleri, şeffaf korkuluk modelleri</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ═══════════════════════════════════════════════════
+       KÜPEŞTE MODELLERİ HUB — Öncelik: 1.0
+       "küpeşte" anahtar kelimesi için ana hedef sayfa
+       ═══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-13-367x367.jpg</image:loc>
+      <image:title>Küpeşte Modelleri — Pleksi, Pirinç, Cam</image:title>
+      <image:caption>Tüm küpeşte modelleri: pleksi küpeşte, pirinç küpeşte, cam korkuluk, şeffaf korkuluk</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-15-367x367.jpg</image:loc>
+      <image:title>Pleksi Küpeşte Modelleri</image:title>
+      <image:caption>Pleksi küpeşte sistemleri ve korkuluk modelleri galerisi</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pirinc-korkuluk/20180315_134805_HDR-e1555924046778-768x1024.jpg</image:loc>
+      <image:title>Pirinç Küpeşte Modelleri</image:title>
+      <image:caption>Pirinç küpeşte ve korkuluk sistemleri, klasik ve modern tasarımlar</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ═══════════════════════════════════════════════════
+       PLEKSİ KÜPEŞTELERİ — Öncelik: 1.0
+       "pleksi küpeşte" ve "küpeşte" için güç sayfaları
+       ═══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-1-367x367.jpg</image:loc>
+      <image:title>Pleksi Küpeşte Modelleri ve Sistemleri</image:title>
+      <image:caption>Pleksi küpeşte modelleri, şeffaf küpeşte sistemleri, imalat ve montaj İstanbul</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-12-298x300.jpg</image:loc>
+      <image:title>Pleksi Küpeşte Sistem Detayları</image:title>
+      <image:caption>Pleksi küpeşte profilleri, dikme ayakları ve sistem bileşenleri</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-17-367x367.jpg</image:loc>
+      <image:title>Pleksi Küpeşte Uygulama Örnekleri</image:title>
+      <image:caption>Gerçek uygulama fotoğrafları: pleksi küpeşte montajı İstanbul</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-18-367x367.jpg</image:loc>
+      <image:title>Pleksi Küpeşte Galeri</image:title>
+      <image:caption>Pleksi küpeşte ve korkuluk sistemleri detay görselleri</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-20-367x367.jpg</image:loc>
+      <image:title>Modern Pleksi Küpeşte Tasarımları</image:title>
+      <image:caption>Modern ve şık pleksi küpeşte tasarım örnekleri</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/pleksi-kupeste-dikme-ayak-modelleri</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-11-2.jpg</image:loc>
+      <image:title>Pleksi Küpeşte Dikme Ayak Modelleri</image:title>
+      <image:caption>Çeşitli dikme ayak tipleri: topuzlu, düz, krom, paslanmaz çelik pleksi küpeşte sistemleri</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-14-1.jpg</image:loc>
+      <image:title>Küpeşte Dikme Ayakları</image:title>
+      <image:caption>Pleksi küpeşte dikme ayak seçenekleri ve profil modelleri</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/pleksi-kupeste-sistemleri-ve-pleksi-kupeste-malzeme-satisi</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-3-298x300.jpg</image:loc>
+      <image:title>Pleksi Küpeşte Malzeme Satışı</image:title>
+      <image:caption>Pleksi küpeşte sistemleri bileşenleri ve malzeme satışı</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ═══════════════════════════════════════════════════
+       PLEKSİ KORKULUK — Öncelik: 1.0
+       "pleksi korkuluk" anahtar kelimesi için güç sayfaları
+       ═══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/klasik-pleksi-korkuluk</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-9-300x300.jpg</image:loc>
+      <image:title>Klasik Pleksi Korkuluk Modelleri</image:title>
+      <image:caption>Klasik pleksi korkuluk sistemleri, merdiven ve balkon uygulamaları İstanbul</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-15-2.jpg</image:loc>
+      <image:title>Pleksi Korkuluk Detay Görünüm</image:title>
+      <image:caption>Klasik pleksi korkuluk profil ve montaj detayları</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-16-1.jpg</image:loc>
+      <image:title>Pleksi Korkuluk Uygulama</image:title>
+      <image:caption>Klasik pleksi korkuluk gerçek proje görselleri</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/pleksi-korkuluk-modelleri</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-korkuluk-slider-1-367x367.jpg</image:loc>
+      <image:title>Pleksi Korkuluk Modelleri Galerisi</image:title>
+      <image:caption>Tüm pleksi korkuluk modelleri: şeffaf, renkli, kristal, buzlu</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-18-2.jpg</image:loc>
+      <image:title>Pleksi Korkuluk Çeşitleri</image:title>
+      <image:caption>Farklı tip ve renkte pleksi korkuluk modelleri</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/pleksi-korkuluk-modelleri-ve-pleksi-merdiven-korkuluk-sistemleri</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-merdiven-korkulugu/pleksi-kupeste-2-1.jpg</image:loc>
+      <image:title>Pleksi Korkuluk Modelleri ve Merdiven Korkuluk Sistemleri</image:title>
+      <image:caption>Pleksi merdiven korkuluk sistemleri tasarım ve uygulama örnekleri</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/seffaf-pleksi-merdiven-korkuluk-modelleri-ve-sistemleri-imalat-ve-montaj</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-merdiven-korkulugu/pleksi-kupeste-3-1.jpg</image:loc>
+      <image:title>Şeffaf Pleksi Merdiven Korkuluk Modelleri</image:title>
+      <image:caption>Şeffaf pleksi merdiven korkuluğu sistemleri, imalat ve montaj İstanbul</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-merdiven-korkulugu/pleksi-kupeste-5-1.jpg</image:loc>
+      <image:title>Şeffaf Pleksi Korkuluk Uygulama</image:title>
+      <image:caption>Şeffaf pleksi merdiven korkuluğu gerçek proje örnekleri</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/pleksi-korkuluk-dikme-ayak-modelleri-ve-pleksi-kupeste-sistemleri-imalat-ve-satis</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-kupeste-modelleri-ve-pleksi-kupeste-sistemleri/pleksi-kupeste-16-2.jpg</image:loc>
+      <image:title>Pleksi Korkuluk Dikme Ayak Modelleri ve Küpeşte Sistemleri</image:title>
+      <image:caption>Pleksi küpeşte sistemleri imalat ve satış, dikme ayak seçenekleri</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ═══════════════════════════════════════════════════
+       PLEKSİ MERDİVEN KORKULUĞU — Öncelik: 0.95
+       ═══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/pleksi-merdiven-korkulugu</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-merdiven-korkulugu/pleksi-kupeste-2-1.jpg</image:loc>
+      <image:title>Pleksi Merdiven Korkuluğu Modelleri</image:title>
+      <image:caption>Pleksi merdiven korkuluğu tasarım ve uygulama, İstanbul profesyonel montaj</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-merdiven-korkulugu/pleksi-kupeste-3-1.jpg</image:loc>
+      <image:title>Merdiven Pleksi Korkuluk</image:title>
+      <image:caption>Merdiven için pleksi korkuluk sistemleri proje örnekleri</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/pleksi-merdiven-korkuluk</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-merdiven-korkulugu/pleksi-kupeste-5-1.jpg</image:loc>
+      <image:title>Pleksi Merdiven Korkuluk Sistemleri</image:title>
+      <image:caption>Pleksi merdiven korkuluk imalat ve montaj İstanbul Ümraniye</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ═══════════════════════════════════════════════════
+       PİRİNÇ KÜPEŞTELERİ — Öncelik: 0.95
+       ═══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/pirinc-kupeste</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pirinc-korkuluk/20180315_134805_HDR-e1555924046778-768x1024.jpg</image:loc>
+      <image:title>Pirinç Küpeşte Modelleri</image:title>
+      <image:caption>Pirinç küpeşte sistemleri, klasik ve modern tasarım, İstanbul imalat ve montaj</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pirinc-korkuluk/20180315_134930_HDR-e1555923957551-768x1024.jpg</image:loc>
+      <image:title>Pirinç Küpeşte Detayları</image:title>
+      <image:caption>Pirinç küpeşte ve korkuluk sistemi detay görselleri</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pirinc-korkuluk/20180315_135658_HDR-e1555924001253-768x1024.jpg</image:loc>
+      <image:title>Pirinç Küpeşte Uygulama</image:title>
+      <image:caption>Pirinç küpeşte gerçek proje uygulamaları</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/pirinc-merdiven-korkulugu</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pirinc-merdiven-korkuluk/20210429_174127-scaled.jpg</image:loc>
+      <image:title>Pirinç Merdiven Korkuluğu</image:title>
+      <image:caption>Pirinç merdiven korkuluğu modelleri, imalat ve montaj</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pirinc-merdiven-korkuluk/20210429_174141-scaled.jpg</image:loc>
+      <image:title>Pirinç Merdiven Korkuluk Detayları</image:title>
+      <image:caption>Pirinç merdiven korkuluğu sistem detayları ve profil seçenekleri</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/pirinc-pleksi-kupeste</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pirinc-korkuluk/2c191b877a1dbd77ee9046776d71da71.jpg</image:loc>
+      <image:title>Pirinç Pleksi Küpeşte Kombine Sistemler</image:title>
+      <image:caption>Pirinç ve pleksi küpeşte kombinasyonu, karma sistem modelleri</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/pirinc-merdiven-korkuluk</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pirinc-merdiven-korkuluk/20210730_155023-scaled.jpg</image:loc>
+      <image:title>Pirinç Merdiven Korkuluk Sistemleri</image:title>
+      <image:caption>Pirinç merdiven korkuluk uygulama örnekleri İstanbul</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/pirinc-korkuluk</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pirinc-korkuluk/84f84fab0a979a55908afe1397bbaf38.jpg</image:loc>
+      <image:title>Pirinç Korkuluk Modelleri</image:title>
+      <image:caption>Pirinç korkuluk tasarım çeşitleri ve sistem seçenekleri</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ═══════════════════════════════════════════════════
+       ŞEFFAF / CAM KORKULUK — Öncelik: 0.95
+       ═══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/seffaf-korkuluk</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/seffaf-korkuluk/IMG-20170829-WA0095.jpg</image:loc>
+      <image:title>Şeffaf Korkuluk Modelleri</image:title>
+      <image:caption>Şeffaf pleksi korkuluk sistemleri, modern mimari çözümler İstanbul</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/seffaf-korkuluk/korkuluk.jpg</image:loc>
+      <image:title>Şeffaf Korkuluk Uygulama</image:title>
+      <image:caption>Şeffaf korkuluk gerçek uygulama görselleri</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/seffaf-merdiven-korkuluk</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/seffaf-merdiven-korkuluk/IMG-20170829-WA0126.jpg</image:loc>
+      <image:title>Şeffaf Merdiven Korkuluk Sistemleri</image:title>
+      <image:caption>Şeffaf merdiven korkuluğu imalat ve montaj, modern konut ve işyeri uygulamaları</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/seffaf-merdiven-korkuluk/IMG-20171007-WA0002.jpg</image:loc>
+      <image:title>Şeffaf Merdiven Korkuluk Detayları</image:title>
+      <image:caption>Şeffaf merdiven korkuluğu profil ve montaj detay görselleri</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/cam-korkuluk</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/seffaf-korkuluk/IMG-20170829-WA0126-367x367.jpg</image:loc>
+      <image:title>Cam Korkuluk Modelleri</image:title>
+      <image:caption>Cam ve pleksi cam korkuluk sistemleri, modern balkon ve merdiven çözümleri</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/pleksi-cam-korkuluk</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/kristal-korkuluk</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- ═══════════════════════════════════════════════════
+       ÖZEL KORKULUK TİPLERİ — Öncelik: 0.8-0.9
+       ═══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/kare-pleksi-korkuluk</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/kare-pleksi-kupeste</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/saydam-korkuluk</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/saydam-merdiven-korkuluk</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/buzlu-korkuluk</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/isiltili-korkuluk</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/sade-pleksi-korkuluk</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/topuz-ayak-korkuluk</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-topuzlar-90.jpg</image:loc>
+      <image:title>Topuzlu Ayak Korkuluk Modelleri</image:title>
+      <image:caption>Topuz ayaklı pleksi korkuluk sistemleri, çeşitli topuz tipleri</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.pleksimerdivenkorkuluklar.com/photo/pleksi-topuzlar-91.jpg</image:loc>
+      <image:title>Pleksi Topuz Ayaklar</image:title>
+      <image:caption>Pleksi küpeşte topuz ayak çeşitleri ve renk seçenekleri</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ═══════════════════════════════════════════════════
+       MALZEME SATIŞI ve İMALAT — Öncelik: 0.9
+       ═══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/pleksi-korkuluk-malzeme-satisi</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/pirinc-korkuluk-malzeme-satisi</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/korkuluk-imlat-ve-montaj</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- ═══════════════════════════════════════════════════
+       FİYAT SAYFALARI — Öncelik: 1.0
+       Kullanıcı niyeti en yüksek sayfalar
+       ═══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/korkuluk-fiyatlari</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/kupeste-modelleri/korkuluk-modelleri-ve-fiyatlari</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- ═══════════════════════════════════════════════════
+       YARDIMCI SAYFALAR — Öncelik: 0.75-0.9
+       ═══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/blog</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/yararli-bilgiler</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/iletisim-bilgileri</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/site-haritasi</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- ═══════════════════════════════════════════════════
+       BLOG YAZILARI — Öncelik: 0.8-0.85
+       ═══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/blog/istanbul-pleksi-kupeste-secim-rehberi</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/blog/merdiven-korkuluk-fiyatlari-nasil-belirlenir</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/blog/pirinc-kupeste-bakimi-ve-uzun-omur-kullanim</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.pleksimerdivenkorkuluklar.com/blog/seffaf-korkuluk-modelleri-ve-uygulama-alanlari</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>
